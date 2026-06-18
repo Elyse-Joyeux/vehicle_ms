@@ -54,18 +54,20 @@ body {
     text-align: center;
 }
 
-.auth-card-header .brand-mark {
-    width: 52px;
-    height: 52px;
-    background: var(--magerwa-gold);
+.auth-card-header .brand-logo-wrap {
+    background: #fff;
     border-radius: 10px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 700;
-    font-size: 1.3rem;
-    color: var(--magerwa-navy);
+    padding: 0.6rem 1rem;
+    display: inline-block;
     margin-bottom: 0.75rem;
+}
+
+.auth-card-header .brand-logo {
+    height: 44px;
+    width: auto;
+    display: block;
+    max-width: 220px;
+    object-fit: contain;
 }
 
 .auth-card-header h1 {
