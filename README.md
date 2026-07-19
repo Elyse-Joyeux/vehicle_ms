@@ -1,6 +1,6 @@
 # Magerwa Vehicle Tracking Management System
 
-A full-stack vehicle tracking system for **Magerwa** (Rwanda's Public Bonded Warehouse), built with **Laravel 12**, MySQL, HTML, CSS, and Bootstrap 5.
+A full-stack vehicle tracking system for **Magerwa** (Rwandan Public Bonded Warehouse), built with **Laravel 12**, MySQL, HTML, CSS, and Bootstrap 5.
 
 ## Features
 
@@ -60,7 +60,7 @@ Edit `.env`:
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=magerwa_vts
+DB_DATABASE=magerwa_vts,
 DB_USERNAME=root
 DB_PASSWORD=rca123
 ```
